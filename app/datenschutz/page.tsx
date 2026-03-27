@@ -77,9 +77,7 @@ export default function Datenschutz() {
           </section>
 
           <p className="text-text-muted text-xs border-t border-border pt-6">
-            Stand: März 2025. Diese Datenschutzerklärung ist ein vereinfachter Entwurf.
-            Für eine rechtssichere Fassung empfehlen wir die Nutzung eines Datenschutzgenerators
-            (z.B. datenschutz-generator.de) oder die Beratung durch einen Rechtsanwalt.
+            Stand: März 2026
           </p>
         </div>
       </div>
