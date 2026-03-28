@@ -1,6 +1,6 @@
 "use client";
 
-import { MessageSquare } from "lucide-react";
+import { MessageSquare, CheckCircle2 } from "lucide-react";
 
 export default function Testimonials() {
   return (
@@ -48,23 +48,23 @@ export default function Testimonials() {
           </div>
         </div>
 
-        {/* Realistische Stats */}
-        <div className="flex flex-wrap justify-center gap-8 mt-12 pt-12 border-t border-border">
-          <div className="text-center">
-            <div className="text-3xl font-bold text-white">3</div>
-            <div className="text-text-secondary text-sm">Projekte abgeschlossen</div>
+        {/* Qualitätsversprechen */}
+        <div className="flex flex-wrap justify-center gap-6 mt-12 pt-12 border-t border-border">
+          <div className="flex items-center gap-2 text-text-secondary">
+            <CheckCircle2 className="w-5 h-5 text-accent" />
+            <span>Persönliche Betreuung</span>
           </div>
-          <div className="text-center">
-            <div className="text-3xl font-bold text-white">100%</div>
-            <div className="text-text-secondary text-sm">Termintreue</div>
+          <div className="flex items-center gap-2 text-text-secondary">
+            <CheckCircle2 className="w-5 h-5 text-accent" />
+            <span>Keine Templates</span>
           </div>
-          <div className="text-center">
-            <div className="text-3xl font-bold text-white">1</div>
-            <div className="text-text-secondary text-sm">Zufriedener Kunde</div>
+          <div className="flex items-center gap-2 text-text-secondary">
+            <CheckCircle2 className="w-5 h-5 text-accent" />
+            <span>Feste Preise</span>
           </div>
-          <div className="text-center">
-            <div className="text-3xl font-bold text-white">0€</div>
-            <div className="text-text-secondary text-sm">Versteckte Kosten</div>
+          <div className="flex items-center gap-2 text-text-secondary">
+            <CheckCircle2 className="w-5 h-5 text-accent" />
+            <span>Schnelle Umsetzung</span>
           </div>
         </div>
       </div>

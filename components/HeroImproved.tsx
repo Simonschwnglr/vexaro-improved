@@ -68,21 +68,23 @@ export default function HeroImproved() {
             </a>
           </div>
 
-          {/* Realistic Stats */}
-          <div className="flex items-center gap-8 pt-8 border-t border-border/50 mt-8">
-            <div className="text-center">
-              <div className="text-2xl font-bold text-white">3</div>
-              <div className="text-text-muted text-xs">Projekte</div>
+          {/* Qualitätsmerkmale */}
+          <div className="flex flex-wrap justify-center gap-6 pt-8 border-t border-border/50 mt-8">
+            <div className="flex items-center gap-2 text-text-secondary text-sm">
+              <CheckCircle2 className="w-5 h-5 text-accent" />
+              <span>Individuelles Design</span>
             </div>
-            <div className="w-px h-10 bg-border" />
-            <div className="text-center">
-              <div className="text-2xl font-bold text-white">100%</div>
-              <div className="text-text-muted text-xs">Termintreue</div>
+            <div className="flex items-center gap-2 text-text-secondary text-sm">
+              <CheckCircle2 className="w-5 h-5 text-accent" />
+              <span>Next.js & moderne Tech</span>
             </div>
-            <div className="w-px h-10 bg-border" />
-            <div className="text-center">
-              <div className="text-2xl font-bold text-white">1</div>
-              <div className="text-text-muted text-xs">Zufriedener Kunde</div>
+            <div className="flex items-center gap-2 text-text-secondary text-sm">
+              <CheckCircle2 className="w-5 h-5 text-accent" />
+              <span>Direkter Kontakt</span>
+            </div>
+            <div className="flex items-center gap-2 text-text-secondary text-sm">
+              <CheckCircle2 className="w-5 h-5 text-accent" />
+              <span>Transparente Preise</span>
             </div>
           </div>
         </div>
