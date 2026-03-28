@@ -59,7 +59,7 @@ export default function CaseStudies() {
         </div>
 
         <div className="space-y-16">
-          {caseStudies.map((study, index) => (
+          {caseStudies.map((study) => (
             <div
               key={study.id}
               className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center"

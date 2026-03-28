@@ -1,22 +1,8 @@
 "use client";
 
-import { useState } from "react";
-import { Quote, ChevronLeft, ChevronRight, Star, MessageSquare } from "lucide-react";
+import { MessageSquare } from "lucide-react";
 
 export default function Testimonials() {
-  const [current, setCurrent] = useState(0);
-
-  // Platzhalter - echte Testimonials einfügen sobald verfügbar
-  const placeholder = {
-    id: 1,
-    name: "Ihr Name hier",
-    role: "Kunde",
-    company: "Ihr Unternehmen",
-    content: "Hier erscheint bald Ihre Bewertung. Werden Sie einer unserer ersten Kunden und profitieren Sie von besonderen Konditionen.",
-    rating: 5,
-    project: "Starter / Pro / Premium"
-  };
-
   return (
     <section className="section-padding bg-surface/30">
       <div className="max-w-6xl mx-auto px-6">
