@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, Clock, Tag } from "lucide-react";
+import { ArrowRight, Clock } from "lucide-react";
 
 interface BlogPost {
   id: number;

@@ -1,6 +1,6 @@
 "use client";
 
-import { Star, Users, Clock, CheckCircle2 } from "lucide-react";
+import { Star, Clock, CheckCircle2 } from "lucide-react";
 
 export default function HeroImproved() {
   return (

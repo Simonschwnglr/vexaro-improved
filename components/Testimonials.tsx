@@ -92,7 +92,7 @@ export default function Testimonials() {
 
             {/* Content */}
             <blockquote className="text-xl md:text-2xl text-white leading-relaxed mb-8">
-              "{testimonial.content}"
+              &ldquo;{testimonial.content}&rdquo;
             </blockquote>
 
             {/* Author */}
