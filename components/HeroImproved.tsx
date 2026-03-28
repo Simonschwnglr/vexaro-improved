@@ -9,21 +9,11 @@ export default function HeroImproved() {
       <div className="absolute inset-0 bg-gradient-hero pointer-events-none z-0" />
       
       <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
-        {/* Trust Badge */}
         <div className="flex flex-col items-center gap-6">
+          {/* Trust Badge */}
           <div className="inline-flex items-center gap-2 bg-accent/10 border border-accent/20 rounded-full px-4 py-2">
-            <div className="flex -space-x-1">
-              {[...Array(5)].map((_, i) => (
-                <div
-                  key={i}
-                  className="w-6 h-6 rounded-full bg-surface border border-accent/30 flex items-center justify-center text-[10px] text-accent font-bold"
-                >
-                  {["J", "M", "T", "S", "A"][i]}
-                </div>
-              ))}
-            </div>
             <span className="text-accent text-sm font-medium">
-              50+ zufriedene Kunden
+              Junges Studio mit frischen Ideen
             </span>
           </div>
 
@@ -56,7 +46,7 @@ export default function HeroImproved() {
             </div>
             <div className="flex items-center gap-2 text-text-secondary">
               <Star className="w-5 h-5 text-accent" />
-              <span>4.9/5 Kundenbewertung</span>
+              <span>Persönliche Betreuung</span>
             </div>
           </div>
 
@@ -73,15 +63,15 @@ export default function HeroImproved() {
               href="#portfolio"
               className="inline-flex items-center justify-center gap-2 border border-border hover:border-accent/50 text-text-secondary hover:text-white font-semibold px-8 py-4 rounded-full transition-all duration-200 text-base"
             >
-              Case Studies ansehen
+              Projekt ansehen
               <span aria-hidden="true">→</span>
             </a>
           </div>
 
-          {/* Social Proof Bar */}
+          {/* Realistic Stats */}
           <div className="flex items-center gap-8 pt-8 border-t border-border/50 mt-8">
             <div className="text-center">
-              <div className="text-2xl font-bold text-white">50+</div>
+              <div className="text-2xl font-bold text-white">3</div>
               <div className="text-text-muted text-xs">Projekte</div>
             </div>
             <div className="w-px h-10 bg-border" />
@@ -91,17 +81,8 @@ export default function HeroImproved() {
             </div>
             <div className="w-px h-10 bg-border" />
             <div className="text-center">
-              <div className="text-2xl font-bold text-white">4.9/5</div>
-              <div className="text-text-muted text-xs">Bewertung</div>
-            </div>
-            <div className="w-px h-10 bg-border hidden sm:block" />
-            <div className="hidden sm:flex items-center gap-2">
-              <div className="flex">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 text-yellow-500 fill-yellow-500" />
-                ))}
-              </div>
-              <span className="text-text-muted text-sm">Trusted by 50+ businesses</span>
+              <div className="text-2xl font-bold text-white">1</div>
+              <div className="text-text-muted text-xs">Zufriedener Kunde</div>
             </div>
           </div>
         </div>

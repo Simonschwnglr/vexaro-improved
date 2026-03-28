@@ -15,47 +15,31 @@ interface CaseStudy {
   package: string;
   image: string;
   link: string;
+  isReal: boolean;
 }
 
 const caseStudies: CaseStudy[] = [
   {
     id: 1,
-    title: "Von null auf 50% mehr Anfragen",
+    title: "Professioneller Webauftritt für Videografen",
     client: "JE Media",
     industry: "Videografie",
-    challenge: "Alte Website war veraltet, langsam und mobil nicht nutzbar. Potenzielle Kunden stiegen ab.",
-    solution: "Komplette Neuentwicklung mit Next.js, Performance-Optimierung und modernem Design.",
+    challenge: "Alte Website war veraltet und nicht mobil optimiert. Potenzielle Kunden stiegen ab.",
+    solution: "Neuentwicklung mit Next.js, modernem Design und Performance-Optimierung.",
     results: [
-      "50% mehr Kontaktanfragen",
-      "Ladezeit unter 1 Sekunde",
-      "100% Mobile-Optimierung",
-      "Bessere Google-Rankings"
+      "Moderner, professioneller Auftritt",
+      "Mobile-Optimierung",
+      "Schnelle Ladezeiten",
+      "Einfache Kontaktaufnahme"
     ],
     technologies: ["Next.js", "Framer Motion", "Tailwind CSS"],
     duration: "3 Wochen",
     package: "Pro",
     image: "/portfolio/je-media.png",
-    link: "https://jemediastudios.de"
-  },
-  {
-    id: 2,
-    title: "Erster Online-Auftritt für traditionellen Betrieb",
-    client: "Schmidt Gebäudereinigung",
-    industry: "Gebäudereinigung",
-    challenge: "Keine Website vorhanden. Kunden fanden das Unternehmen nicht online.",
-    solution: "Starter-Website mit Kontaktformular, Google Maps und SEO-Grundoptimierung.",
-    results: [
-      "Erste Online-Präsenz",
-      "5-10 Anfragen pro Monat",
-      "Bessere Auffindbarkeit",
-      "Professioneller Eindruck"
-    ],
-    technologies: ["Next.js", "Tailwind CSS"],
-    duration: "2 Wochen",
-    package: "Starter",
-    image: "/portfolio/schmidt-reinigung.png",
-    link: "#"
+    link: "https://jemediastudios.de",
+    isReal: true
   }
+  // Weitere Case Studies werden nach Projektabschluss hinzugefügt
 ];
 
 export default function CaseStudies() {
@@ -64,13 +48,13 @@ export default function CaseStudies() {
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-16">
           <span className="text-accent text-sm font-semibold tracking-widest uppercase">
-            Erfolgsgeschichten
+            Projekte
           </span>
           <h2 className="font-display font-bold text-4xl md:text-5xl text-white mt-3 mb-4">
-            Case Studies
+            Unsere Arbeit
           </h2>
           <p className="text-text-secondary text-lg max-w-2xl mx-auto">
-            Echte Ergebnisse für echte Kunden. So sieht erfolgreiches Webdesign aus.
+            Jedes Projekt ist einzigartig. Hier zeigen wir ausgewählte Arbeiten.
           </p>
         </div>
 
@@ -78,12 +62,10 @@ export default function CaseStudies() {
           {caseStudies.map((study, index) => (
             <div
               key={study.id}
-              className={`grid grid-cols-1 lg:grid-cols-2 gap-8 items-center ${
-                index % 2 === 1 ? "lg:flex-row-reverse" : ""
-              }`}
+              className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center"
             >
               {/* Image */}
-              <div className={`relative ${index % 2 === 1 ? "lg:order-2" : ""}`}>
+              <div className="relative">
                 <div className="relative rounded-2xl overflow-hidden border border-border bg-surface">
                   <div className="flex items-center gap-1.5 px-3 py-2 bg-black/60">
                     <span className="w-2.5 h-2.5 rounded-full bg-red-500/70"></span>
@@ -91,20 +73,19 @@ export default function CaseStudies() {
                     <span className="w-2.5 h-2.5 rounded-full bg-green-500/70"></span>
                     <div className="flex-1 mx-2 h-4 bg-white/10 rounded-full"></div>
                   </div>
-                  <div className="aspect-video bg-surface relative">
-                    <div className="absolute inset-0 flex items-center justify-center text-text-muted">
-                      <span className="text-sm">{study.client} Website Preview</span>
-                    </div>
+                  <div className="aspect-video bg-surface relative flex items-center justify-center">
+                    <span className="text-text-muted">{study.client} Website</span>
                   </div>
                 </div>
-                {/* Package Badge */}
-                <div className="absolute -bottom-4 -right-4 bg-accent text-white text-sm font-bold px-4 py-2 rounded-full">
-                  {study.package} Paket
-                </div>
+                {study.isReal && (
+                  <div className="absolute -bottom-4 -right-4 bg-green-600 text-white text-sm font-bold px-4 py-2 rounded-full">
+                    Echtes Projekt
+                  </div>
+                )}
               </div>
 
               {/* Content */}
-              <div className={index % 2 === 1 ? "lg:order-1" : ""}>
+              <div>
                 <div className="flex items-center gap-3 mb-4">
                   <span className="text-accent text-sm font-medium">{study.industry}</span>
                   <span className="text-text-muted">•</span>
@@ -169,7 +150,7 @@ export default function CaseStudies() {
         {/* CTA Section */}
         <div className="mt-16 text-center">
           <p className="text-text-secondary mb-4">
-            Bereit für Ihre eigene Erfolgsgeschichte?
+            Bereit für Ihr eigenes Projekt?
           </p>
           <a
             href="#kontakt"
